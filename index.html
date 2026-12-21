@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <!-- SPDX-License-Identifier: GPL-3.0-only -->
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Border Ball, a satirical dodgeball arcade game with ten waves and ten coach duels."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#130e2d" />
+    <title>Border Ball · USA vs. America</title>
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <div id="frame">
+      <main id="game" role="application" aria-label="Border Ball arcade game">
+        <canvas id="view"></canvas>
+        <h1 class="sr">Border Ball</h1>
+        <div class="utility">
+          <button type="button" class="icon" id="audio" aria-label="Sound" hidden></button>
+          <button type="button" class="icon" id="pause" aria-label="Pause" hidden>
+            <svg viewBox="0 0 24 24"><path d="M5 3h5v18H5zm9 0h5v18h-5z" /></svg>
+          </button>
+        </div>
+        <div id="menu">
+          <noscript>Turn on JavaScript to play Border Ball.</noscript>
+        </div>
+        <div id="lanes" hidden></div>
+        <div id="footer" hidden></div>
+        <div id="veil" hidden>
+          <section
+            class="panel"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="heading"
+            id="panel"
+          ></section>
+        </div>
+        <div id="live" class="sr" aria-live="polite"></div>
+      </main>
+    </div>
+    <script src="src/drawing.js"></script>
+    <script src="src/game.js"></script>
+  </body>
+</html>

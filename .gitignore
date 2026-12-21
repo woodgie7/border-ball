@@ -1,0 +1,17 @@
+# Keep generated exports, local settings and build clutter out of commits.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.local
+*.db
+*.sqlite*
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+coverage/
+borderball.html
